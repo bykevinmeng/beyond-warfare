@@ -76,6 +76,62 @@ aside{border-left:1px solid var(--line);overflow-y:auto;padding:16px 18px 28px;b
 .track{height:14px;background:#22272c;border-radius:3px;overflow:hidden}.track i{display:block;height:100%;background:var(--gold);transition:width 1s;width:0}
 .bar span:last-child{text-align:right}
 .tag{display:inline-block;font-size:13px;border-radius:999px;padding:2px 10px;background:#3a3220;color:var(--gold);margin-bottom:8px}
+/* polish layer */
+.card{padding:7px 10px!important;margin:4px 0!important;gap:2px 10px!important}
+.card .t{font-size:15px!important}
+.card .d{font-size:13px;line-height:1.35}
+.card button{min-height:34px!important;font-size:14px!important;padding:0 11px!important}
+.grp{margin:12px 0 2px!important}
+.wallet b{font-size:22px!important}
+#stageTxt{padding:3px 10px!important;margin-top:6px!important;font-size:14px!important}
+.crowd{width:min(290px,50%)!important;padding:6px 10px 8px!important}
+.crowd p{font-size:13px!important}
+.legend{font-size:12.5px;max-width:200px;padding:6px 10px!important}
+.hook{padding:5px 12px!important;font-size:13px!important}.hook b{font-size:19px!important}
+
+body{background:radial-gradient(1200px 600px at 30% -10%,#1a1f25,transparent 60%),var(--bg)}
+header{background:linear-gradient(180deg,#14181d,#111417);box-shadow:0 1px 0 #000}
+header h1{letter-spacing:-.01em}
+button{border-radius:10px;transition:border-color .2s,background .2s,transform .1s}
+button:active:not(:disabled){transform:translateY(1px)}
+button.pri{box-shadow:0 4px 18px -6px #d9b25f88}
+#cut{-webkit-appearance:none;appearance:none;height:10px;border-radius:99px;background:linear-gradient(90deg,#8e3b33,var(--red) var(--p,0%),#262c32 var(--p,0%));margin:10px 0 4px;cursor:pointer}
+#cut::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#f4ead6;border:4px solid var(--red);box-shadow:0 2px 10px #0009}
+#cut::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#f4ead6;border:4px solid var(--red)}
+.ticks span{font-variant-numeric:tabular-nums;transition:background .3s,color .3s}
+.ticks span.done{color:#e9b7ae}
+.illus{border-radius:99px;background:#d9b25f12}
+#stageTxt{background:#0c0f12;border:1px solid var(--line);border-radius:10px;padding:6px 12px;margin-top:8px}
+.mapbox{box-shadow:inset 0 0 120px #000a}
+.c{stroke:#0b0d10;stroke-opacity:.85}
+.c:hover,.c.sel{stroke:#fff;stroke-width:1.6;filter:drop-shadow(0 0 4px #fff6)}
+.grat{fill:none;stroke:#ffffff;stroke-opacity:.05;stroke-width:.6;vector-effect:non-scaling-stroke;pointer-events:none}
+.rim{fill:none;stroke:#ffffff22;stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:none}
+.seal{transition:opacity 1.6s;pointer-events:none}
+.pins use{filter:drop-shadow(0 0 2px #f3d98caa)}
+.hook,.legend,.crowd{background:#0d1013cc;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid #ffffff14;box-shadow:0 10px 30px -12px #000c}
+.hook{border-radius:12px;padding:8px 14px}
+.crowd{border-radius:14px}
+.crowd .lbl{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--mute);margin-bottom:2px}
+.crowd .lbl b{font-family:Newsreader,Georgia,serif;font-size:20px;color:var(--ink)}
+.crowd .meter{height:6px;border-radius:99px;background:#262c32;overflow:hidden;margin:4px 0 2px}
+.crowd .meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--green));transition:width 1s}
+.legend{border-radius:12px}
+#tip{border-radius:12px;box-shadow:0 12px 30px -10px #000;backdrop-filter:blur(6px)}
+aside{background:linear-gradient(180deg,#121519,#0f1215)}
+.wallet{background:#121519;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:4px}
+.wbar{grid-column:1/-1;height:8px;border-radius:99px;background:#262c32;display:flex;overflow:hidden;margin-top:4px}
+.wbar i{display:block;height:100%;transition:width 1s}
+.wbar .s{background:var(--green)}.wbar .l{background:var(--gold)}
+.grp{text-transform:none;letter-spacing:.01em;margin:18px 0 6px;display:flex;align-items:center;gap:8px}
+.grp::after{content:"";flex:1;height:1px;background:var(--line)}
+.card{border:1px solid #ffffff0d;border-radius:12px;padding:10px 12px;margin:6px 0;background:#161a1f;transition:background .4s,border-color .4s}
+.card:hover{border-color:#ffffff24}
+.card i{width:14px;height:14px;border-radius:4px;box-shadow:0 0 10px currentColor}
+.card.own{background:#15221a;border-color:#5fae6e55}
+.card button{border-radius:99px;background:#20262c}
+.card button:not(:disabled):not(.x){border-color:#d9b25f66;color:#f1dcaa}
+.card.own button{background:#24402c;border-color:var(--green);color:#d8f3de}
 #sources{padding:40px max(5vw,16px) 60px;border-top:1px solid var(--line);max-width:1100px}
 #sources h2{font-size:32px;margin-bottom:14px}
 #sources ol{padding:0}#sources ol li{margin:0 0 12px;padding-left:2.2em;text-indent:-2.2em;list-style:none}
@@ -83,6 +139,15 @@ aside{border-left:1px solid var(--line);overflow-y:auto;padding:16px 18px 28px;b
 #sources a{color:var(--gold);overflow-wrap:anywhere}
 #cap{position:absolute;left:50%;top:62px;transform:translateX(-50%);width:min(860px,92%);background:#0b0d0ff2;border:1px solid var(--line);border-radius:12px;padding:14px 20px;font-size:22px;line-height:1.35;display:none;z-index:4}
 #cap small{display:block;font-size:14px;color:var(--mute);margin-top:6px}
+#war{position:absolute;inset:0;display:none;place-items:center;background:#111417e6;z-index:5;padding:16px}
+#war .box{width:min(980px,100%);background:#14181c;border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+#war .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#war .tag{margin:0}
+#war h2{font-size:clamp(24px,2.4vw,34px);margin:6px 0 4px}
+#war .sub{color:var(--mute);margin:0 0 6px;font-size:16px;min-height:3em}
+#war svg{width:100%;height:auto;display:block}
+#war .ev{font-size:15px;margin:8px 0 0;opacity:0;transition:opacity .8s}#war .ev.on{opacity:1}
+#war .ev small{display:block;color:var(--mute);font-size:13px;margin-top:4px}
 #hero{position:absolute;inset:0;display:none;place-items:center;background:#111417ee;text-align:center;padding:24px;z-index:5}
 #hero .in{max-width:1000px}#hero .big{font-size:clamp(40px,6vw,88px)}
 #hero p{font-size:clamp(18px,1.8vw,26px);color:var(--mute);margin:14px auto 0;max-width:820px}
@@ -99,6 +164,7 @@ body.present #cap{display:block}body.present .hook{display:none}
     <p>Cut military spending, then spend it. National armies go; police and a small, accountable UN peace force stay (McCloy-Zorin, 1961).</p>
   </div>
   <div class="btns">
+    <button id="warBtn">What if war breaks out?</button>
     <button id="crBtn">Costa Rica</button>
     <button id="srcBtn">Sources</button>
     <button id="presentBtn" class="pri">Present</button>
@@ -116,11 +182,14 @@ body.present #cap{display:block}body.present .hook{display:none}
 <main>
   <div class="mapbox" id="mapbox">
     <svg id="map" viewBox="0 0 960 470" preserveAspectRatio="xMidYMid meet" role="img" aria-label="World map of military spending and upgrades">
-      <defs><symbol id="person" viewBox="0 0 10 16"><circle cx="5" cy="3.2" r="2.7"/><path d="M1.2 15.6V9.8a3.8 3.8 0 0 1 7.6 0v5.8z"/></symbol></defs>
-      <g id="zoomg"><path id="sea" class="sea"/><g id="countries"></g><g id="pins" class="pins"></g></g>
+      <defs><symbol id="person" viewBox="0 0 10 16"><circle cx="5" cy="3.2" r="2.7"/><path d="M1.2 15.6V9.8a3.8 3.8 0 0 1 7.6 0v5.8z"/></symbol>
+      <radialGradient id="gS" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#3b1f1c"/><stop offset="1" stop-color="#180d0c"/></radialGradient>
+        <radialGradient id="gN" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#1f3038"/><stop offset="1" stop-color="#0d1519"/></radialGradient>
+        <radialGradient id="gB" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#2f7fb8"/><stop offset="1" stop-color="#103556"/></radialGradient></defs>
+      <g id="zoomg"><path id="sea" class="seal" fill="url(#gS)"/><path id="seaN" class="seal" fill="url(#gN)" opacity="0"/><path id="seaB" class="seal" fill="url(#gB)" opacity="0"/><g id="countries"></g><g id="pins" class="pins"></g><path id="rim" class="rim"/></g>
     </svg>
     <div class="hook"><span><b>$2.89T</b>world military spending, 2025 (SIPRI)</span><span><b class="g">$175B</b>a year would end U.S. poverty (Bregman 43)</span></div>
-    <div class="crowd"><svg id="crowd" viewBox="0 0 360 120" aria-label="Crowd of people, one per upgrade"></svg><p id="mood"></p></div>
+    <div class="crowd"><div class="lbl"><span>World mood</span><b id="moodN"></b></div><div class="meter"><i></i></div><svg id="crowd" viewBox="0 0 360 120" aria-label="Crowd of people, one per upgrade"></svg><p id="mood"></p></div>
     <div class="legend">
       <div><span class="sw" style="background:var(--red)"></span>military spending (brighter = more)</div>
       <div><span class="sw" style="background:#4b2b2b"></span>no SIPRI figure</div>
@@ -131,6 +200,12 @@ body.present #cap{display:block}body.present .hook{display:none}
     <div id="tip"></div>
     <div id="cap"></div>
     <div id="hero"><div class="in" id="heroIn"></div></div>
+    <div id="war"><div class="box">
+      <div class="top"><span class="tag">Hypothetical scenario, not real countries</span><button id="warClose">Close</button></div>
+      <h2 id="warH"></h2><p class="sub" id="warP"></p>
+      <svg id="warSvg" viewBox="0 0 900 330" aria-label="Diagram of a hypothetical conflict between Country A and Country B"></svg>
+      <p class="ev" id="warEv">Evidence: in UN missions studied by Hultman et al., "deploying several thousand troops and several hundred police dramatically reduces civilian killings" (875).<small>A small force can't stop a superpower's army. That's why the plan only creates it once every national army is being disbanded under inspection. No big army is left to invade with, and inspectors would catch anyone rebuilding one.</small></p>
+    </div></div>
   </div>
   <aside id="panel"></aside>
 </main>
@@ -140,6 +215,7 @@ body.present #cap{display:block}body.present .hook{display:none}
     <li>Country spending, share of GDP and spending per person come from the SIPRI Military Expenditure Database (2025 release, v1.2), in current US dollars. 161 countries have a figure since 2015; the latest year is shown, and SIPRI's own estimates are marked. Countries SIPRI has no figure for (for example Yemen, Syria and the UAE) say "no data." The world total, $2,887 billion, is SIPRI's and includes its estimates for those countries, so it is bigger than the sum of the countries on the map.</li>
     <li>The slider cuts world military spending by 0 to 95%. The seven stages are the steps McCloy-Zorin says the programme must include (Principle 3, items a–e), plus the first inspected cuts (Principles 4–6) and the UN peace force (Principle 7). The statement says disarmament happens "by stages" but gives no order, number of stages or percentages, so the order and the percentages here are illustrative. The last 5% stands in for the UN peace force and police.</li>
     <li>Upgrade prices are published estimates, mostly yearly costs, listed below. They come from different years and methods, and some overlap (hunger and extreme poverty, for example), so the totals are rough. The forest fund and the internet investment are one-time amounts.</li>
+    <li>The "What if war breaks out?" scene is hypothetical: Country A and Country B are made up. Inspection comes from McCloy-Zorin (Principle 6) and the peace force from Principle 7. The no-veto vote is this project's proposal, not part of McCloy-Zorin. The evidence that UN troops protect civilians is from Hultman et al.</li>
     <li>Which countries turn green, the blue ocean and the people on the map are symbolic. They show where each kind of spending would mostly go, not measured results.</li>
   </ul>
   <h3 style="font-size:15px;margin:24px 0 12px">Works cited (MLA)</h3>
@@ -149,6 +225,7 @@ body.present #cap{display:block}body.present .hook{display:none}
     <li>Barbey, Christophe. <i>Non-Militarisation: Countries without Armies: Identification Criteria and First Findings</i>. Åland Islands Peace Institute, Oct. 2015. Working Papers from the Åland Islands Peace Institute, <a href="https://www.transcend.org/tms/wp-content/uploads/2015/10/Working-paper-on-countries-without-armies.pdf">www.transcend.org/tms/wp-content/uploads/2015/10/Working-paper-on-countries-without-armies.pdf</a>.</li>
     <li>Convention on Biological Diversity. "Target 19: Mobilize $200 Billion per Year for Biodiversity from All Sources, Including $30 Billion through International Finance." <i>Kunming-Montreal Global Biodiversity Framework</i>, 2022, <a href="https://www.cbd.int/gbf/targets/19/">www.cbd.int/gbf/targets/19/</a>.</li>
     <li>Bregman, Rutger. <i>Utopia for Realists: And How We Can Get There</i>. Translated by Elizabeth Manton, Bloomsbury, 2017.</li>
+    <li>Hultman, Lisa, et al. "United Nations Peacekeeping and Civilian Protection in Civil War." <i>American Journal of Political Science</i>, vol. 57, no. 4, 2013, pp. 875–91, <a href="https://doi.org/10.1111/ajps.12036">https://doi.org/10.1111/ajps.12036</a>.</li>
     <li>International Telecommunication Union. "Connecting Humanity: ITU Publishes Study on Investment Needed to Connect Remaining 3 Billion People by 2030." <i>ITU</i>, 17 Sept. 2020, <a href="https://www.itu.int/en/mediacentre/Pages/PR16-2020-ITU-publishes-Connecting-Humanity-study.aspx">www.itu.int/en/mediacentre/Pages/PR16-2020-ITU-publishes-Connecting-Humanity-study.aspx</a>.</li>
     <li>International Energy Agency. "A Roadmap for Universal Energy Access." <i>World Energy Outlook 2025</i>, IEA, 2025, <a href="https://www.iea.org/reports/world-energy-outlook-2025/achieving-access-for-all">www.iea.org/reports/world-energy-outlook-2025/achieving-access-for-all</a>.</li>
     <li>Inter-Agency Task Force on Financing for Development. <i>Closing the Global SDG4 Financing Gap: Accelerating Sustainable Financing Solutions for Education</i>. Financing Policy Brief Series no. 1, United Nations, 2025, <a href="https://financing.desa.un.org/sites/default/files/2025-02/Brief%20Series%20-%20UNESCO_Financing%20Gap.pdf">financing.desa.un.org/sites/default/files/2025-02/Brief%20Series%20-%20UNESCO_Financing%20Gap.pdf</a>.</li>
@@ -163,6 +240,8 @@ body.present #cap{display:block}body.present .hook{display:none}
     <li>World Bank and World Health Organization. <i>Analysis of Pandemic Preparedness and Response (PPR) Architecture, Financing Needs, Gaps and Mechanisms</i>. Prepared for the G20 Joint Finance and Health Task Force, 10 Feb. 2022, <a href="https://www.g20.utoronto.ca/2022/G20-FHTF-Financing-Gaps-for-PPR-WHOWB-Feb-10_Final.pdf">www.g20.utoronto.ca/2022/G20-FHTF-Financing-Gaps-for-PPR-WHOWB-Feb-10_Final.pdf</a>.</li>
     <li>World Health Organization. "WHO Estimates Cost of Reaching Global Health Targets by 2030." <i>WHO</i>, 17 July 2017, <a href="https://www.who.int/news/item/17-07-2017-who-estimates-cost-of-reaching-global-health-targets-by-2030">www.who.int/news/item/17-07-2017-who-estimates-cost-of-reaching-global-health-targets-by-2030</a>.</li>
   </ol>
+  <h3 style="font-size:15px;margin:28px 0 8px">AI disclosure</h3>
+  <p style="max-width:75ch;margin:0 0 16px">I built this site with help from Claude, an AI model made by Anthropic. I came up with the idea, the argument, what the simulation should show, and every design decision, and I asked for each change. Claude wrote the code, found the military spending data and the upgrade cost estimates, and drafted the on-screen text. Every number on the page comes from a source cited above and was checked against it.</p>
   <p class="note">Map: Natural Earth via world-atlas 2.0.2. Country regions: world-countries 5.1.0. Built with D3 7.9.0 and TopoJSON client 3.1.0, all inside this page, so it works offline once loaded. SIPRI data used under SIPRI's fair-use terms for non-commercial teaching.</p>
 </section>
 <script>// https://d3js.org v7.9.0 Copyright 2010-2023 Mike Bostock
@@ -216,7 +295,7 @@ const feats = topojson.feature(TOPO, TOPO.objects.countries).features.filter(f =
 feats.forEach(f => { if (!f.id) f.id = 'XKX'; });
 const proj = d3.geoNaturalEarth1().fitExtent([[8,8],[952,462]], {type:'Sphere'});
 const path = d3.geoPath(proj);
-d3.select('#sea').attr('d', path({type:'Sphere'}));
+d3.selectAll('#sea,#seaN,#seaB,#rim').attr('d', path({type:'Sphere'}));
 const red = d3.scaleLog().domain([30, 954000]).range(['#5a2c29', '#d0584a']).clamp(true);
 const rec = f => { const x = info(f.id), d = DATA.D[x[0]]; return {x, d}; };
 const cs = gC.selectAll('path').data(feats).join('path').attr('d', path)
@@ -230,31 +309,47 @@ function colorOf(f) {
   const ups = UP.filter(u => u[6](x));
   const got = ups.filter(u => own.has(u[0]));
   if (!got.length) return c;
-  const target = got.some(u => u[0] === 'forest') ? '#2f8f4a' : '#5fae6e';
+  const target = '#4f9e62';
   return d3.interpolateRgb(c, target)(.1 + .9 * got.length / ups.length);
 }
 function paint() {
   cs.attr('fill', colorOf);
   const happy = own.size / UP.length;
-  d3.select('#sea').attr('fill', own.has('ocean') ? '#1d5a86' : d3.interpolateRgb('#2a1616', '#1c2a33')(happy));
-  document.getElementById('mapbox').style.background = `radial-gradient(ellipse at 50% 45%, ${d3.interpolateRgb('#2a1a1a', '#16222c')(happy)}, #111417 72%)`;
-  // symbolic people on the map: one per country per upgrade bought (up to 18 per upgrade)
+  d3.select('#seaN').attr('opacity', Math.min(1, happy * 1.4));
+  d3.select('#seaB').attr('opacity', own.has('ocean') ? 1 : 0);
+  const mm = document.querySelector('.crowd .meter i'); if (mm) mm.style.width = happy * 100 + '%';
+  const ml = document.getElementById('moodN'); if (ml) ml.textContent = `${own.size} of ${UP.length}`;
+  document.getElementById('mapbox').style.background = `radial-gradient(ellipse at 50% 45%, ${d3.interpolateRgb('#24171a', '#142029')(happy)}, #0e1114 75%)`;
+  // symbolic people on the map: scattered over the land each upgrade helps, not tied to one country
   const pts = [];
-  UP.forEach((u, ui) => {
-    if (!own.has(u[0]) || u[0] === 'ocean') return;
-    const fs = feats.filter(f => info(f.id)[0] && u[6](info(f.id)) && path.area(f) > 6);
-    fs.sort((a, b) => path.area(b) - path.area(a));
-    fs.slice(0, 18).forEach((f, j) => {
-      const [cx, cy] = path.centroid(f); const a = ui * 2.4, r = 5 + (ui % 3) * 3;
-      pts.push({k: u[0] + f.id, j, x: cx + Math.cos(a) * r - 2.5, y: cy + Math.sin(a) * r - 4});
-    });
-  });
+  UP.forEach((u, ui) => { if (own.has(u[0])) pinSpots(u).forEach((q, j) => pts.push({k: u[0] + j, j, x: q[0] - 3, y: q[1] - 9})); });
   gP.selectAll('use').data(pts, p => p.k).join(
-    en => en.append('use').attr('href', '#person').attr('width', 5).attr('height', 8).attr('x', p => p.x).attr('y', p => p.y - 10).attr('opacity', 0)
+    en => en.append('use').attr('href', '#person').attr('width', 6).attr('height', 9.6).attr('x', p => p.x).attr('y', p => p.y - 10).attr('opacity', 0)
       .call(e => e.transition().delay(p => RM ? 0 : p.j * 40).duration(RM ? 0 : 600).ease(d3.easeBackOut).attr('y', p => p.y).attr('opacity', 1)),
     up => up,
     ex => ex.transition().duration(RM ? 0 : 300).attr('opacity', 0).remove());
   drawCrowd();
+}
+
+// random land points inside an upgrade's region (seeded, so they stay put), cached per upgrade
+const spotCache = {};
+function pinSpots(u) {
+  if (spotCache[u[0]]) return spotCache[u[0]];
+  if (u[0] === 'ocean') return spotCache[u[0]] = [];
+  let seed = [...u[0]].reduce((a, c) => a * 31 + c.charCodeAt(0), 7) >>> 0;
+  const rnd = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const fs = feats.filter(f => info(f.id)[0] && u[6](info(f.id)));
+  const single = fs.length === 1, want = single ? 8 : 18, out = [];
+  const [[x0, y0], [x1, y1]] = single ? path.bounds(fs[0]) : [[0, 0], [960, 470]];
+  for (let tries = 0; out.length < want && tries < 6000; tries++) {
+    const x = x0 + rnd() * (x1 - x0), y = y0 + rnd() * (y1 - y0);
+    const ll = proj.invert([x, y]); if (!ll || ll[1] < -50 || ll[1] > 72) continue;
+    const bk = proj(ll); if (!bk || Math.hypot(bk[0] - x, bk[1] - y) > .5 || !d3.geoContains({type: 'Sphere'}, ll)) continue;
+    if (!fs.some(f => d3.geoContains(f, ll))) continue;
+    if (out.some(q => Math.hypot(q[0] - x, q[1] - y) < 14)) continue;
+    out.push([x, y]);
+  }
+  return spotCache[u[0]] = out;
 }
 
 // crowd: one person per upgrade
@@ -262,6 +357,7 @@ const crowd = d3.select('#crowd');
 const P = UP.map((u, i) => ({u, x: 24 + (i % 8) * 44 + (i >= 8 ? 22 : 0), y: i < 8 ? 52 : 110, s: i < 8 ? .78 : .85}));
 const pg = crowd.selectAll('g').data(P).join('g').attr('transform', p => `translate(${p.x},${p.y}) scale(${p.s})`);
 pg.append('title').text(p => 'Happy when you buy: ' + p.u[2]);
+pg.append('ellipse').attr('cy', 1).attr('rx', 17).attr('ry', 3.5).attr('fill', '#000').attr('opacity', .45);
 pg.append('path').attr('class', 'body').attr('d', 'M-15 0 v-12 a15 15 0 0 1 30 0 v12z');
 pg.append('circle').attr('class', 'head').attr('cy', -34).attr('r', 12);
 pg.append('circle').attr('cx', -4).attr('cy', -36).attr('r', 1.6).attr('fill', '#111');
@@ -279,7 +375,7 @@ function drawCrowd() {
     if (on && !p.was && !RM) g.transition().duration(250).attr('transform', `translate(${p.x},${p.y - 8}) scale(${p.s})`).transition().duration(350).ease(d3.easeBounceOut).attr('transform', `translate(${p.x},${p.y}) scale(${p.s})`);
     p.was = on;
   });
-  document.getElementById('mood').textContent = `${own.size} of ${UP.length} people are happy. Each one cheers up when you buy their upgrade.`;
+  document.getElementById('mood').textContent = own.size === UP.length ? 'Everyone is happy.' : 'Each person cheers up when you buy their upgrade.';
 }
 
 function tick(el, to, fmt) {
@@ -291,7 +387,7 @@ function tick(el, to, fmt) {
 
 // side panel
 const panel = document.getElementById('panel');
-const walletHTML = `<div class="wallet"><div>Moved out of war<b id="wCut">$0</b></div><div>Spent on upgrades<b id="wSpent">$0</b></div><div class="left">Left to spend<b id="wLeft">$0</b></div></div>`;
+const walletHTML = `<div class="wallet"><div>Moved out of war<b id="wCut">$0</b></div><div>Spent on upgrades<b id="wSpent">$0</b></div><div class="left">Left to spend<b id="wLeft">$0</b></div><div class="wbar"><i class="s" id="wbS"></i><i class="l" id="wbL"></i></div></div>`;
 function renderShop() {
   mode = 'shop'; sel = null; cs.classed('sel', false);
   let g0 = '';
@@ -308,6 +404,8 @@ function updateShop() {
   tick(document.getElementById('wCut'), budget(), fB);
   tick(document.getElementById('wSpent'), spent(), fB);
   tick(document.getElementById('wLeft'), left, fB);
+  document.getElementById('wbS').style.width = spent() / WORLD * 100 + '%';
+  document.getElementById('wbL').style.width = Math.max(0, left) / WORLD * 100 + '%';
   panel.querySelectorAll('.card').forEach(c => {
     const u = UP.find(x => x[0] === c.dataset.k), b = c.querySelector('button'), has = own.has(u[0]);
     c.classList.toggle('own', has);
@@ -431,6 +529,7 @@ document.getElementById('ticks').innerHTML = STAGES.map((s, i) => `<span data-v=
 function setCut(v) {
   cut = v; document.getElementById('cut').value = v;
   document.getElementById('cutPct').textContent = v + '%';
+  document.getElementById('cut').style.setProperty('--p', v / 95 * 100 + '%');
   // if the budget shrinks below what's spent, undo the most expensive upgrades first
   while (spent() > budget() + 1e-9) { const u = UP.filter(u => own.has(u[0])).sort((a, b) => b[3] - a[3])[0]; own.delete(u[0]); }
   const si = stageOf(v), st = STAGES[si];
@@ -441,6 +540,64 @@ function setCut(v) {
 }
 document.getElementById('cut').addEventListener('input', e => setCut(+e.target.value));
 document.querySelectorAll('#ticks span').forEach(s => s.onclick = () => setCut(+s.dataset.v));
+
+// hypothetical conflict scene: Country A vs Country B (abstract, not on the real map)
+const war = document.getElementById('war'), ws = d3.select('#warSvg');
+const WAR = [
+ ['A conflict breaks out', 'Country A gathers armed men at its border with Country B. In this world, no national armies exist, so even a small build-up stands out.'],
+ ['Inspectors spot it', 'International inspectors, who already check that every country stays disarmed, report the build-up to the UN.'],
+ ['The UN votes: no veto', 'Every member votes on sending the peace force, and every member pays for it. In this plan, no single country can block it with a veto.'],
+ ['The peace force deploys', 'A small UN force, made of troops that countries agreed to provide, moves between the armed group and civilians.'],
+ ['Civilians are protected', 'The force shields civilians while the dispute goes to peaceful settlement. It protects people; it doesn\'t win a war.']
+];
+let warT = [];
+function drawWar() {
+  ws.selectAll('*').remove();
+  ws.append('path').attr('d', 'M20 40 Q120 10 250 30 L430 28 L445 120 L425 220 L440 310 L240 318 Q90 320 30 290 Q8 170 20 40z').attr('fill', '#3a3733');
+  ws.append('path').attr('d', 'M430 28 L620 22 Q800 18 880 60 Q895 180 870 300 Q700 325 440 310 L425 220 L445 120z').attr('fill', '#35503c');
+  ws.append('path').attr('d', 'M430 28 L445 120 L425 220 L440 310').attr('fill', 'none').attr('stroke', '#9aa1a8').attr('stroke-width', 2).attr('stroke-dasharray', '6 6');
+  ws.append('text').attr('x', 200).attr('y', 70).text('Country A').attr('fill', '#cfc9c0').attr('font-size', 22).attr('text-anchor', 'middle');
+  ws.append('text').attr('x', 680).attr('y', 70).text('Country B').attr('fill', '#cfc9c0').attr('font-size', 22).attr('text-anchor', 'middle');
+  const civ = d3.range(10).map(i => [560 + (i % 5) * 46, 175 + Math.floor(i / 5) * 62]);
+  ws.append('g').attr('class', 'civ').selectAll('use').data(civ).join('use').attr('href', '#person').attr('x', d => d[0]).attr('y', d => d[1]).attr('width', 18).attr('height', 29).attr('fill', '#f3d98c');
+  ws.append('text').attr('x', 652).attr('y', 300).text('civilians').attr('fill', '#cfc9c0').attr('font-size', 15).attr('text-anchor', 'middle');
+  ws.append('g').attr('class', 'flare').attr('opacity', 0).call(g => { g.append('circle').attr('cx', 440).attr('cy', 170).attr('r', 70).attr('fill', '#c25a4e').attr('opacity', .25); g.append('circle').attr('cx', 440).attr('cy', 170).attr('r', 38).attr('fill', '#c25a4e').attr('opacity', .35); });
+  const arm = d3.range(14).map(i => [300 + (i % 4) * 26 + (i % 2) * 6, 120 + Math.floor(i / 4) * 36]);
+  ws.append('g').attr('class', 'arm').selectAll('circle').data(arm).join('circle').attr('cx', 120).attr('cy', d => d[1]).attr('r', 8).attr('fill', '#d0584a').attr('opacity', 0);
+  ws.append('g').attr('class', 'eye').attr('opacity', 0).attr('transform', 'translate(190,282)').call(g => {
+    g.append('rect').attr('x', -70).attr('y', -22).attr('width', 260).attr('height', 44).attr('rx', 8).attr('fill', '#0b0d0f').attr('stroke', '#d9b25f');
+    g.append('text').attr('x', 60).attr('y', 6).attr('text-anchor', 'middle').attr('fill', '#d9b25f').attr('font-size', 17).text('Inspectors: build-up reported');
+  });
+  ws.append('g').attr('class', 'vote').attr('opacity', 0).attr('transform', 'translate(560,80)').call(g => {
+    g.append('text').attr('x', 0).attr('y', 30).attr('fill', '#ece8e1').attr('font-size', 16).text('UN vote to deploy (no veto)');
+    g.append('rect').attr('x', 0).attr('y', 40).attr('width', 280).attr('height', 18).attr('rx', 4).attr('fill', '#22272c');
+    g.append('rect').attr('class', 'yes').attr('x', 0).attr('y', 40).attr('width', 0).attr('height', 18).attr('rx', 4).attr('fill', '#5fb7d9');
+  });
+  const un = d3.range(9).map(i => [480, 70 + i * 28]);
+  ws.append('g').attr('class', 'un').selectAll('g').data(un).join('g').attr('transform', `translate(880,30)`).attr('opacity', 0)
+    .call(g => { g.append('circle').attr('r', 10).attr('fill', '#5fb7d9'); g.append('text').attr('y', 4).attr('text-anchor', 'middle').attr('font-size', 9).attr('font-weight', 700).attr('fill', '#0b2233').text('UN'); });
+}
+function warPhase(i) {
+  const d = RM ? 0 : 1600;
+  document.getElementById('warH').textContent = `${i + 1}. ${WAR[i][0]}`;
+  document.getElementById('warP').textContent = WAR[i][1];
+  const arm = ws.select('.arm').selectAll('circle'), un = ws.select('.un').selectAll('g');
+  if (i >= 0) { ws.select('.flare').transition().duration(d).attr('opacity', i >= 4 ? 0 : 1); arm.transition().duration(d).attr('opacity', 1).attr('cx', p => i >= 4 ? p[0] - 150 : p[0]); }
+  if (i >= 1) ws.select('.eye').transition().duration(d / 2).attr('opacity', 1);
+  if (i >= 2) { ws.select('.vote').transition().duration(d / 2).attr('opacity', 1); ws.select('.yes').transition().delay(d / 3).duration(d).attr('width', 240); }
+  if (i >= 3) un.transition().delay((p, j) => j * 120).duration(d).attr('opacity', 1).attr('transform', p => `translate(${p[0]},${p[1]})`);
+  document.getElementById('warEv').classList.toggle('on', i >= 4);
+}
+// auto = play all phases on a timer (each → in present mode jumps to the end)
+function showWar(auto) {
+  warT.forEach(clearTimeout); warT = [];
+  war.style.display = 'grid'; drawWar();
+  if (auto === false) { for (let i = 0; i < WAR.length; i++) warPhase(i); return; }
+  WAR.forEach((w, i) => warT.push(setTimeout(() => warPhase(i), RM ? 0 : 300 + i * 4200)));
+}
+function hideWar() { warT.forEach(clearTimeout); warT = []; war.style.display = 'none'; }
+document.getElementById('warBtn').onclick = () => showWar();
+document.getElementById('warClose').onclick = hideWar;
 
 // presentation mode
 const hero = document.getElementById('hero'), heroIn = document.getElementById('heroIn'), cap = document.getElementById('cap');
@@ -474,6 +631,8 @@ const STEPS = [
   () => { hero.style.display = 'none'; reset(); const us = byIso('USA'); renderCountry(us); zoomTo(us, 2.2, .05);
     return 'The United States spent $954 billion in 2025, a third of the world total. That one budget is about ten times what ending world hunger costs each year.'; },
   ...STAGES.slice(1).map((st, i) => stageStep(i + 1)),
+  () => { hero.style.display = 'none'; fillAll(); renderShop(); showWar();
+    return 'What if someone breaks the peace? A hypothetical.<small>Country A and Country B are made up. Step through with → when it finishes.</small>'; },
   () => { hero.style.display = 'none'; fillAll(); showCR();
     return 'Costa Rica already did this. It abolished its army in 1948, and its schools and social insurance grew in the decades after.'; },
   () => { zoomReset(); fillAll(); renderShop();
@@ -481,7 +640,7 @@ const STEPS = [
     hero.style.display = 'grid'; return 'Thank you.<small>Press → to play with the simulation yourself.</small>'; }
 ];
 function go(i) {
-  clearT(); step = Math.max(0, Math.min(STEPS.length - 1, i));
+  clearT(); hideWar(); step = Math.max(0, Math.min(STEPS.length - 1, i));
   const t = STEPS[step]();
   cap.innerHTML = t.includes('<small>') ? t : `${t}<small>Step ${step + 1} of ${STEPS.length} · arrow keys to move · Esc to exit</small>`;
 }
@@ -492,12 +651,12 @@ function startPresent() {
 }
 // After the last slide: leave present mode but stay fullscreen, keeping the fully upgraded world.
 function freePlay() {
-  clearT(); document.body.classList.remove('present'); hero.style.display = 'none'; step = -1;
+  clearT(); hideWar(); document.body.classList.remove('present'); hero.style.display = 'none'; step = -1;
   document.getElementById('presentBtn').textContent = 'Present';
   zoomReset(); fillAll(); renderShop();
 }
 function stopPresent() {
-  clearT(); document.body.classList.remove('present'); hero.style.display = 'none'; step = -1;
+  clearT(); hideWar(); document.body.classList.remove('present'); hero.style.display = 'none'; step = -1;
   document.getElementById('presentBtn').textContent = 'Present';
   try { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (e) {}
 }
@@ -508,10 +667,11 @@ document.addEventListener('keydown', e => {
   else if (['ArrowLeft','ArrowUp','PageUp'].includes(e.key)) { e.preventDefault(); go(step - 1); }
   else if (e.key === 'Escape') stopPresent();
 });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !document.body.classList.contains('present')) hideWar(); });
 
 const hh = () => document.documentElement.style.setProperty('--hh', document.querySelector('header').offsetHeight + 'px');
 hh(); const hro = new ResizeObserver(hh); hro.observe(document.querySelector('header'));
-renderShop(); paint();
+renderShop(); setCut(0);
 }
 </script>
 </body>
